@@ -15,4 +15,4 @@
 * Discusión sobre tecnología para la base de datos con dos posibles candidatos: MongoDB y SQLite.
 
 **Observaciones:** 
-Raúl López Calvo se ausenta de la reunión, además no hemos podido contactar con él.
+* Raúl López Calvo se ausenta de la reunión, además no hemos podido contactar con él.
