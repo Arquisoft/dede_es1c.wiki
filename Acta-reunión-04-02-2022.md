@@ -14,4 +14,5 @@
 * Modificación de README.md [Issue](https://github.com/Arquisoft/dede_es1c/issues/2#issue-1123014313)
 * Discusión sobre tecnología para la base de datos con dos posibles candidatos: MongoDB y SQLite.
 
-**Observaciones:** Raúl López Calvo se ausenta de la reunión, además no hemos podido contactar con él.
+**Observaciones:** 
+Raúl López Calvo se ausenta de la reunión, además no hemos podido contactar con él.
