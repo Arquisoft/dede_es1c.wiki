@@ -29,5 +29,5 @@
 > <br>[Familiarizarse con Mongo.db](https://github.com/Arquisoft/dede_es1c/issues/12)<br/>
 
 **Observaciones:**
-Hemos contactado con el profesor para indicarle que seguimos sin tener contacto con Raúl López Calvo.
+<br>Hemos contactado con el profesor para indicarle que seguimos sin tener contacto con Raúl López Calvo.<br/>
 
