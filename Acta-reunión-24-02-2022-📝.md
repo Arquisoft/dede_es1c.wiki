@@ -1,13 +1,13 @@
-**Fecha:** 24/02/2022
+**Fecha:** 24/02/2022 📆 
 
-**Participantes:** 
+**Participantes:** 👭 
 
 * Laura Vigil Laruelo
 * Álvaro López Fueyo
 * Iván Valle Soto
 * Héctor Martín Gutiérrez
 
-**Acuerdos:**
+**Acuerdos:** 👍 
 
 * Seguir el workflow de github, utilizado una rama Hotfix para modificar los cambios en producción.
 * La tienda como ya se acordo en reuniones anteriores venderá videojuegos, se enviará el producto al cliente en formato fisico.
@@ -26,6 +26,6 @@
 > Abiertas:
 [Hotfix](https://github.com/Arquisoft/dede_es1c/issues/79)
 
-**Observaciones:**
+**Observaciones:** 💡 
 <br>_Ninguna_<br/>
 
