@@ -1,13 +1,13 @@
-**Fecha:** 21/02/2022
+**Fecha:** 21/02/2022📆
 
-**Participantes:** 
+**Participantes:** 👭
 
 * Laura Vigil Laruelo
 * Álvaro López Fueyo
 * Iván Valle Soto
 * Héctor Martín Gutiérrez
 
-**Acuerdos:**
+**Acuerdos:**👍
 
 * Generación de documentación en formato HTML para la primera entrega del prototipo del proyecto.
 
@@ -23,6 +23,6 @@
 > Abiertas:
 <br>_Ninguna_<br/>
 
-**Observaciones:**
+**Observaciones:**💡
 <br>_Ninguna_<br/>
 
