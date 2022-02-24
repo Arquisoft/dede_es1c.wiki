@@ -1,13 +1,13 @@
-**Fecha:** 17/02/2022
+**Fecha:** 17/02/2022 📆
 
-**Participantes:**
+**Participantes:**👭
 
 * Laura Vigil Laruelo
 * Álvaro López Fueyo
 * Iván Valle Soto
 * Héctor Martín Gutiérrez
 
-**Acuerdos:**
+**Acuerdos:**👍
 
 * Documentación en Español.
 * La tematica escogida será una tienda de videojuegos estilo Steam, es decir los productos tendrán formato electrónico.
@@ -27,6 +27,6 @@
 > <br>[Doc: Puntos 3,5,6](https://github.com/Arquisoft/dede_es1c/issues/31)<br/>
 > <br>[Tutoriales sobre las tecnologias del proyecto](https://github.com/Arquisoft/dede_es1c/issues/33)<br/>
 
-**Observaciones:**
+**Observaciones:**💡
 <br>Raúl López Calvo ya no forma parte del equipo.<br/>
 
