@@ -25,6 +25,7 @@
 
 > Abiertas:
 [Hotfix](https://github.com/Arquisoft/dede_es1c/issues/79)
+[Creación Milestone](https://github.com/Arquisoft/dede_es1c/issues/81)
 
 **Observaciones:** 💡 
 <br>_Ninguna_<br/>
