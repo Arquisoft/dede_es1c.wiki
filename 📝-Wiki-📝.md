@@ -14,7 +14,7 @@ Son los miembros del equipo que han participado.
 
 **Acuerdos:** 👍
 
-Se trata de los acuerdos a los que hemos llegado
+Se trata de los acuerdos a los que hemos llegado.
 
 **Observaciones:** 💡
 
