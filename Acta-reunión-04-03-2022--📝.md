@@ -16,10 +16,11 @@
 # Frontend
 ## Laura
 * Reunión donde se abordan quienes realizan las diferentes pantallas
-*[Pantalla carro](https://github.com/Arquisoft/dede_es1c/issues/92)
-*[Pantalla página principal](https://github.com/Arquisoft/dede_es1c/issues/91)
+* [Pantalla carro](https://github.com/Arquisoft/dede_es1c/issues/92)
+* [Pantalla página principal](https://github.com/Arquisoft/dede_es1c/issues/91)
+
 ## Iván
-*[Pantalla proceso de pedido y pago](https://github.com/Arquisoft/dede_es1c/issues/89)
-*[Pantalla Log-in ](https://github.com/Arquisoft/dede_es1c/issues/88)
+* [Pantalla proceso de pedido y pago](https://github.com/Arquisoft/dede_es1c/issues/89)
+* [Pantalla Log-in ](https://github.com/Arquisoft/dede_es1c/issues/88)
 **Observaciones:** 💡 
 * _Ninguna_
