@@ -22,5 +22,6 @@
 ## Iván
 * [Pantalla proceso de pedido y pago](https://github.com/Arquisoft/dede_es1c/issues/89)
 * [Pantalla Log-in ](https://github.com/Arquisoft/dede_es1c/issues/88)
+
 **Observaciones:** 💡 
 * _Ninguna_
