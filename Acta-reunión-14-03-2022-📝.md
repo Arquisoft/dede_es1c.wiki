@@ -16,7 +16,10 @@
 **Resultados:**
 
 > Cerradas:
-<br>_Ninguna_<br/>
+* https://github.com/Arquisoft/dede_es1c/issues/118
+* https://github.com/Arquisoft/dede_es1c/issues/116
+* https://github.com/Arquisoft/dede_es1c/issues/115
+* https://github.com/Arquisoft/dede_es1c/issues/119
 
 > Abiertas:
 <br>_Ninguna_<br/>
