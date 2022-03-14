@@ -17,7 +17,7 @@
 
 > Cerradas:
 * [Prototipo aplicación v0.1-Laura](https://github.com/Arquisoft/dede_es1c/issues/118)
-* [Prototipo aplicación v0.1 - Álvaro López Fueyo](https://github.com/Arquisoft/dede_es1c/issues/116)
+* [Prototipo aplicación v0.1-Álvaro López Fueyo](https://github.com/Arquisoft/dede_es1c/issues/116)
 * [Prototipo aplicación v0.1-Ivan](https://github.com/Arquisoft/dede_es1c/issues/115)
 * [Prototipo aplicación v0.1-Héctor](https://github.com/Arquisoft/dede_es1c/issues/119)
 
