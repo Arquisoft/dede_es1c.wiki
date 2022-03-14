@@ -15,7 +15,7 @@
 
 **Resultados:**
 
-Cerradas:
+> Cerradas:
 * https://github.com/Arquisoft/dede_es1c/issues/118
 * https://github.com/Arquisoft/dede_es1c/issues/116
 * https://github.com/Arquisoft/dede_es1c/issues/115
